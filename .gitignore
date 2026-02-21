@@ -1,0 +1,13 @@
+# *.o
+.vscode
+
+
+# SDK and build files
+SDK/
+build/
+bin/
+*.o
+*.a
+*.so
+*.rknn
+*.bin
